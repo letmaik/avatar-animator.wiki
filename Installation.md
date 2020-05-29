@@ -1,3 +1,5 @@
+THIS PAGE IS OUTDATED! SEE THE README.
+
 # Installation
 
 ## Prerequisites
